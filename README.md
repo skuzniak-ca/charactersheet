@@ -1,12 +1,15 @@
 # Charactersheet
 
-Charactersheet is a locally-running tabletop RPG character tracker. It lets you define your own "universe" metadata - the stats, skills, resource tracks, and currencies that your game system uses - and then build characters under those universes. So you can run a Dungeons & Dragons character with Strength / Dexterity / Constitution alongside a homebrew character whose stats are Curiosity / Intrigue / Gumption, in the same app, without the data model getting in the way. Built in Flutter so the same codebase can target Linux desktop today and Android / iOS later.
+Charactersheet is a locally-running tabletop RPG character tracker. It lets you define your own 'universe' metadata - the stats, skills, resource tracks, and currencies that your game system uses - and then build characters under those universes. This means can run a Dungeons & Dragons character with Strength / Dexterity / Constitution alongside a homebrew character whose stats are Curiosity / Intrigue / Gumption, in the same app, without the data model getting in the way. Built in Flutter so the same codebase can target Linux desktop today and Android / iOS later.
 
+## Maintenance
+
+Charactersheet is currently archived, I am not planning to make any changes to it.
 
 ## How It Works
 
-1. You create a "universe" - a rule system or campaign setting (D&D 5e, Pathfinder, your homebrew, anything you can describe in stats and skills)
-2. The universe defines its own stats (e.g. STR/DEX/CON, or APP/POW/EDU, or whatever you want), resource tracks (HP, Sanity, Mana), currencies (gold, credits, eurodollars), and skills
+1. You create a 'universe' - a rule system or campaign setting (D&D 5e, Pathfinder, your homebrew, anything you can describe in stats and skills)
+2. Via your config, the universe defines its own stats (e.g. STR/DEX/CON, or APP/POW/EDU, or whatever you want), resource tracks (HP, Sanity, Mana), currencies (gold, credits, eurodollars), and skills
 3. You create characters under that universe; each character inherits the universe's metadata and gets editable values for every stat, track, currency, and skill
 4. Each character also has a name, race, multi-class list, level, status (active/retired/deceased), portrait, backstory, session notes, and a rich inventory table
 5. A tree-style home page shows universes → characters; archived universes move to an "Orphaned Characters" section so you never lose a sheet
@@ -52,7 +55,7 @@ dev_dependencies:
 
 ## Installation
 
-Charactersheet is built with Flutter, so you need the Flutter SDK first. Flutter has no installer - download the SDK archive (3.44+), extract it somewhere (e.g. `~/flutter`), and add its `bin/` directory to your `PATH`. See the [official install guide](https://docs.flutter.dev/get-started/install/linux).
+Charactersheet is built with Flutter, so you need the Flutter SDK first. Flutter has no installer, meaning you download the SDK archive (3.44+), extract it somewhere (e.g. `~/flutter`), and add its `bin/` directory to your `PATH`. See the [official install guide](https://docs.flutter.dev/get-started/install/linux).
 
 ```bash
 # Clone the repo
